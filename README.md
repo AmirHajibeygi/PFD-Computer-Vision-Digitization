@@ -1,5 +1,7 @@
 # Rule-Based Digitization of Process Flow Diagrams
 
+> **Python setup:** Install the project dependencies with `python -m pip install -r requirements.txt`. Versions are unpinned; see the setup and limitations below for external software and configuration.
+
 A computer-vision project for converting process flow diagram (PFD) images into structured information about equipment, process streams, instruments, and candidate control connections. The system combines OpenCV image processing, equipment-specific geometry, sample-symbol matching, and optical character recognition (OCR).
 
 ![Three-layer PFD digitization workflow](figures/figure_01.png)

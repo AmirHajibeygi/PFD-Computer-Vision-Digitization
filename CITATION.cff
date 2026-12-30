@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite this repository."
+type: software
+title: "Rule-Based Digitization of Process Flow Diagrams"
+authors:
+  - given-names: "Amir"
+    family-names: "Hajibeygi"
+  - given-names: "Ramin"
+    family-names: "Bozorgmehry Boozarjomehry"
+repository-code: "https://github.com/AmirHajibeygi/PFD-Computer-Vision-Digitization"

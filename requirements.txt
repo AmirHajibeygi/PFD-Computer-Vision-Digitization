@@ -1,0 +1,9 @@
+# Dependencies inferred from project imports; versions are not pinned or independently verified.
+numpy
+opencv-python
+pytesseract
+easyocr
+torch
+scipy
+scikit-image
+XlsxWriter
