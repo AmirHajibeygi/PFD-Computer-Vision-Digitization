@@ -1,5 +1,10 @@
 # Rule-Based Digitization of Process Flow Diagrams
 
+**PROCESS INTELLIGENCE · COMPUTER VISION**  
+[Research portfolio](https://github.com/AmirHajibeygi) · [All projects](https://github.com/AmirHajibeygi?tab=repositories)
+
+---
+
 > **Python setup:** Install the project dependencies with `python -m pip install -r requirements.txt`. Versions are unpinned; see the setup and limitations below for external software and configuration.
 
 A computer-vision project for converting process flow diagram (PFD) images into structured information about equipment, process streams, instruments, and candidate control connections. The system combines OpenCV image processing, equipment-specific geometry, sample-symbol matching, and optical character recognition (OCR).
