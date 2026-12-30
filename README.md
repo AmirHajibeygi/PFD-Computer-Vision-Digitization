@@ -5,6 +5,28 @@
 
 ---
 
+<div align="center">
+
+<img src="figures/figure_09.png" alt="Example process-diagram recognition and connectivity output." width="680">
+
+<sub>Example process-diagram recognition and connectivity output.</sub>
+
+</div>
+
+## Project at a glance
+
+| | |
+| --- | --- |
+| **Problem** | How can equipment, streams and control connections be extracted from process flow diagrams? |
+| **Method** | Combine image processing, equipment-specific recognition, OCR and line tracing. |
+| **Result and scope** | The project reports 382 of 393 evaluated equipment elements detected; this reported evaluation has not been independently reproduced. |
+
+**Contents:** [What the project does](#what-the-project-does) · [Example outputs](#example-outputs) · [Reported evaluation](#reported-evaluation) · [Repository contents](#repository-contents) · [Setup](#setup) · [Entry points](#entry-points) · [Limitations and verification](#limitations-and-verification) · [Project team](#project-team)
+
+**Related projects:** [distillation process and control](https://github.com/AmirHajibeygi/Control-Process-Simulation)
+
+---
+
 > **Python setup:** Install the project dependencies with `python -m pip install -r requirements.txt`. Versions are unpinned; see the setup and limitations below for external software and configuration.
 
 A computer-vision project for converting process flow diagram (PFD) images into structured information about equipment, process streams, instruments, and candidate control connections. The system combines OpenCV image processing, equipment-specific geometry, sample-symbol matching, and optical character recognition (OCR).
